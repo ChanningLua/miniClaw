@@ -1,0 +1,20 @@
+[
+  {
+    "id": "morning-brief",
+    "cron": "0 9 * * 1-5",
+    "prompt": "Generate today's morning briefing: summarize pending tasks, highlight any overdue items, and list today's scheduled activities.",
+    "enabled": true
+  },
+  {
+    "id": "health-check",
+    "cron": "*/30 * * * *",
+    "prompt": "Run system health check: verify model endpoint connectivity, check channel connection status, and report memory store availability.",
+    "enabled": true
+  },
+  {
+    "id": "weekly-report",
+    "cron": "0 17 * * 5",
+    "prompt": "Compile weekly activity report: count sessions handled, summarize topics covered, list new memory entries created, and note any recurring issues.",
+    "enabled": true
+  }
+]
